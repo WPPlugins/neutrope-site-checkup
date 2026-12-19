@@ -1,0 +1,244 @@
+/**
+ * Neutrope WP Compatibility Monitor - 管理画面スタイル
+ */
+
+.nwpcm-wrap .nwpcm-toolbar {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 16px;
+	flex-wrap: wrap;
+	margin: 16px 0;
+	padding: 12px 16px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.nwpcm-toolbar-info {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.nwpcm-env {
+	display: flex;
+	align-items: center;
+	gap: 18px;
+	flex-wrap: wrap;
+}
+
+.nwpcm-email-info {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.nwpcm-rescan {
+	text-align: right;
+}
+
+.nwpcm-rescan-help {
+	margin: 6px 0 0;
+	font-size: 12px;
+}
+
+.nwpcm-env-item {
+	font-size: 13px;
+}
+
+.nwpcm-muted {
+	color: #787c82;
+}
+
+.nwpcm-active {
+	color: #00833f;
+	font-weight: 600;
+}
+
+.nwpcm-rescan-form {
+	margin: 0;
+}
+
+/* ステータス集計カード */
+.nwpcm-summary {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 12px 0 24px;
+}
+
+.nwpcm-summary-card {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	min-width: 96px;
+	padding: 12px 16px;
+	text-align: center;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-left-width: 4px;
+	border-radius: 6px;
+}
+
+.nwpcm-summary-count {
+	font-size: 24px;
+	font-weight: 600;
+	line-height: 1;
+}
+
+.nwpcm-summary-label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+/* ステータス別カラー */
+.nwpcm-summary-card.nwpcm-status-ok {
+	border-left-color: #00a32a;
+}
+
+.nwpcm-summary-card.nwpcm-status-caution {
+	border-left-color: #dba617;
+}
+
+.nwpcm-summary-card.nwpcm-status-needs_check {
+	border-left-color: #e26f00;
+}
+
+.nwpcm-summary-card.nwpcm-status-danger,
+.nwpcm-summary-card.nwpcm-review-error {
+	border-left-color: #d63638;
+}
+
+.nwpcm-summary-card.nwpcm-review-warning {
+	border-left-color: #dba617;
+}
+
+.nwpcm-summary-card.nwpcm-review-info {
+	border-left-color: #72aee6;
+}
+
+/* バッジ */
+.nwpcm-badge,
+.nwpcm-vendor-badge {
+	display: inline-block;
+	min-width: 3.2em;
+	padding: 2px 8px;
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.6;
+	text-align: center;
+	border-radius: 10px;
+	white-space: nowrap;
+}
+
+.nwpcm-badge {
+	color: #fff;
+}
+
+.nwpcm-badge.nwpcm-status-ok {
+	background: #00a32a;
+}
+
+.nwpcm-badge.nwpcm-status-caution {
+	background: #dba617;
+	color: #1d2327;
+}
+
+.nwpcm-badge.nwpcm-status-needs_check {
+	background: #e26f00;
+}
+
+.nwpcm-badge.nwpcm-status-danger,
+.nwpcm-badge.nwpcm-review-error {
+	background: #d63638;
+}
+
+.nwpcm-badge.nwpcm-review-warning {
+	background: #dba617;
+	color: #1d2327;
+}
+
+.nwpcm-badge.nwpcm-review-info {
+	background: #72aee6;
+	color: #1d2327;
+}
+
+.nwpcm-vendor-badge {
+	color: #1d2327;
+	background: #f0f0f1;
+	border: 1px solid #c3c4c7;
+}
+
+.nwpcm-vendor-badge.nwpcm-vendor-first_party {
+	color: #0a4b78;
+	background: #e7f5ff;
+	border-color: #72aee6;
+}
+
+/* テーブル */
+.nwpcm-table-scroll {
+	max-width: 100%;
+	overflow-x: auto;
+	margin-top: 8px;
+}
+
+.nwpcm-table-scroll:focus-visible {
+	outline: 2px solid #2271b1;
+	outline-offset: 2px;
+}
+
+.nwpcm-table-scroll .nwpcm-table {
+	min-width: 780px;
+	margin-top: 0;
+}
+
+.nwpcm-table {
+	margin-top: 8px;
+}
+
+.nwpcm-table .nwpcm-plugin-name {
+	font-weight: 600;
+}
+
+.nwpcm-table .nwpcm-update-arrow {
+	color: #d63638;
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.nwpcm-table .nwpcm-update-uri code,
+.nwpcm-theme-table code,
+.nwpcm-review-table code {
+	font-size: 11px;
+	word-break: break-all;
+}
+
+.nwpcm-review-table .nwpcm-snippet {
+	display: inline-block;
+	max-width: 520px;
+	margin-top: 4px;
+	white-space: normal;
+}
+
+.nwpcm-reasons ul {
+	margin: 0;
+	padding-left: 1.2em;
+	list-style: disc;
+}
+
+.nwpcm-reasons li {
+	margin: 0 0 2px;
+	font-size: 12px;
+}
+
+.nwpcm-empty,
+.nwpcm-card {
+	padding: 16px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 6px;
+}
+
+.nwpcm-card {
+	margin: 16px 0 24px;
+}
